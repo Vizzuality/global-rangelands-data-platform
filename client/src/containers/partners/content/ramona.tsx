@@ -326,6 +326,12 @@ const RamonaBody = () => {
         <section className="flex flex-col gap-3">
           <SectionHeading>Documentation</SectionHeading>
           <p>Algorithm Theoretical Basis Document and Validation Report (D6/D11)</p>
+          <p>
+            RAMONA was funded by the European Space Agency (ESA) under the EOAFRICA program. More
+            information on this and other projects conducted under the EOAFRICA program can be found
+            at:{" "}
+            <BodyLink href="https://africa.apex.esa.int/">https://africa.apex.esa.int/</BodyLink>
+          </p>
         </section>
 
         <section className="flex flex-col gap-4">
