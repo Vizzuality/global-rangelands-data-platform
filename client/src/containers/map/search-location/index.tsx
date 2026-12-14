@@ -7,29 +7,34 @@ import {
   SearchResultItemNotFound,
   SearchResultList,
 } from "@/components/ui/search-location";
-import { useOpenStreetMapsLocations } from "@/hooks/openstreetmaps";
+import { GeocodingFeature, useMapboxGeocodingLocations } from "@/hooks/mapbox-geocoding";
 import { useTranslations } from "@/i18n";
 import { cn } from "@/lib/utils";
 import { PopoverClose } from "@radix-ui/react-popover";
-import { ChevronRightIcon, MapIcon, MapPinIcon, SearchIcon, XIcon } from "lucide-react";
+import { ChevronRightIcon, MapPinIcon, SearchIcon, XIcon } from "lucide-react";
+import { useLocale } from "next-intl";
 import { useCallback, useMemo, useState } from "react";
 import { useMap } from "react-map-gl/mapbox";
 import type { LngLatBoundsLike } from "mapbox-gl";
 import { useDebouncedValue } from "rooks";
 
 type LocationOption = {
-  value: number | undefined;
+  value: string;
   label: string;
   bbox: LngLatBoundsLike;
 };
 
-type FeatureOption = Omit<LocationOption, "bbox">;
+function getLocationLabel({ properties }: GeocodingFeature): string {
+  if (properties.full_address) return properties.full_address;
+  return [properties.name, properties.place_formatted].filter(Boolean).join(", ");
+}
 
 type SearchLocationProps = {
   onOpenChange: (open: boolean) => void;
 };
 const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
   const t = useTranslations();
+  const locale = useLocale();
 
   const [open, setOpen] = useState(true);
   const [locationSearch, setLocationSearch] = useState("");
@@ -38,10 +43,10 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
 
   const [debouncedSearch] = useDebouncedValue(locationSearch, 500);
 
-  const { data: locationData = [] } = useOpenStreetMapsLocations(
+  const { data: locationData = [] } = useMapboxGeocodingLocations(
     {
       q: debouncedSearch,
-      format: "json",
+      language: locale,
       limit: 5,
     },
     {
@@ -52,32 +57,24 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
 
   const locationOptions = useMemo(() => {
     if (!Array.isArray(locationData) || debouncedSearch.length < 1) return [];
-    return locationData?.reduce<LocationOption[]>((prev, curr) => {
-      if (!curr.boundingbox) return prev;
-      // nominatim boundingbox: [min latitude, max latitude, min longitude, max longitude]
-      const [minLat, maxLat, minLng, maxLng] = curr.boundingbox;
-
-      // mapbox bounds
-      // [[lng, lat] - southwestern corner of the bounds
-      // [lng, lat]] - northeastern corner of the bounds
-      const mapboxBounds = [
-        [Number(minLng), Number(minLat)],
-        [Number(maxLng), Number(maxLat)],
-      ];
+    return locationData.reduce<LocationOption[]>((prev, feature) => {
+      const bbox = feature.properties.bbox;
+      if (!bbox) return prev;
+      const [minLng, minLat, maxLng, maxLat] = bbox;
 
       return [
         ...prev,
         {
-          value: curr.place_id ?? undefined,
-          label: curr.display_name ?? "",
-          bbox: mapboxBounds as LngLatBoundsLike,
+          value: feature.id,
+          label: getLocationLabel(feature),
+          bbox: [
+            [minLng, minLat],
+            [maxLng, maxLat],
+          ],
         },
       ];
     }, []);
   }, [locationData, debouncedSearch]);
-
-  // TODO: add real features
-  const featuresOptions: FeatureOption[] = [];
 
   const handleSearchChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
     setLocationSearch(e.target.value);
@@ -97,10 +94,6 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
     },
     [map],
   );
-
-  const handleFeatureOptionClick = useCallback((option: FeatureOption) => {
-    // TODO: handle feature option click
-  }, []);
 
   const handleOpenChange = useCallback(
     (open: boolean) => {
@@ -172,26 +165,6 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
                 ) : (
                   <SearchResultItemNotFound>
                     <MapPinIcon className="mt-0.5 h-4 w-4 shrink-0" />
-                  </SearchResultItemNotFound>
-                )}
-              </SearchResultList>
-            )}
-
-            {!!debouncedSearch?.length && (
-              <SearchResultList title={t("Rangelands features")}>
-                {featuresOptions?.length ? (
-                  featuresOptions.map((option) => (
-                    <SearchResultItem
-                      key={option.value}
-                      option={option}
-                      onOptionClick={handleFeatureOptionClick}
-                    >
-                      <MapIcon className="mt-0.5 h-4 w-4 shrink-0" />
-                    </SearchResultItem>
-                  ))
-                ) : (
-                  <SearchResultItemNotFound>
-                    <MapIcon className="mt-0.5 h-4 w-4 shrink-0" />
                   </SearchResultItemNotFound>
                 )}
               </SearchResultList>
