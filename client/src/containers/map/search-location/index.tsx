@@ -56,7 +56,7 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
   );
 
   const locationOptions = useMemo(() => {
-    if (!Array.isArray(locationData) || debouncedSearch.length < 1) return [];
+    if (debouncedSearch.length < 1) return [];
     return locationData.reduce<LocationOption[]>((prev, feature) => {
       const bbox = feature.properties.bbox;
       if (!bbox) return prev;
