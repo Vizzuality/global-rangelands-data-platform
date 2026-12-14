@@ -1,6 +1,5 @@
 import axios from "axios";
 
-export const APIOpenStreetMapLocation = axios.create({
-  baseURL: "https://nominatim.openstreetmap.org",
-  headers: {},
+export const APIMapboxGeocoding = axios.create({
+  baseURL: "https://api.mapbox.com/search/geocode/v6",
 });

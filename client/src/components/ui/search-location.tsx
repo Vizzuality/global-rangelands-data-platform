@@ -16,7 +16,7 @@ const SearchResultList = ({ title, children }: SearchResultListProps) => {
 };
 
 type SearchOption<T> = T & {
-  value: number | undefined;
+  value: string;
   label: string;
 };
 
