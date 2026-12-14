@@ -1,6 +1,6 @@
 "use client";
 import MapComponent from "@/components/map";
-import { MAPBOX_STYLE } from "@/components/map/constants";
+import { BOUNDARIES_ATTRIBUTION, MAPBOX_STYLE } from "@/components/map/constants";
 import { AttributionControl } from "react-map-gl/mapbox";
 import LayerManager from "./layer-manager";
 import Navigation from "@/containers/navigation";
@@ -27,7 +27,11 @@ const Map = () => {
         maxZoom={14}
         logoPosition="bottom-left"
       >
-        <AttributionControl style={{ fontSize: "10px" }} position="bottom-right" />
+        <AttributionControl
+          customAttribution={BOUNDARIES_ATTRIBUTION}
+          style={{ fontSize: "10px" }}
+          position="bottom-right"
+        />
         <LayerManager />
         <Controls />
         <FeatureMarkers />

@@ -1,3 +1,7 @@
+// Required by the GISCO terms for the 2024 country boundaries in both basemap styles: https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units
+export const BOUNDARIES_ATTRIBUTION =
+  "© EuroGeographics for the administrative boundaries © UN-FAO";
+
 export const DEFAULT_VIEW_STATE = {
   longitude: -3.2207287487196936,
   latitude: 43.29971784965869,

@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Marquee from "@/components/ui/marquee";
+import { BOUNDARIES_ATTRIBUTION } from "@/components/map/constants";
 import GMVLogo from "@/assets/images/gmv-logo-color.png";
 import VizzLogo from "@/assets/images/vizzuality-logo-color.png";
 import GizLogo from "@/assets/images/partners/giz.png";
@@ -190,7 +191,10 @@ const Footer = () => {
         <div className="h-px w-full bg-brown-light" />
 
         <div className="flex flex-col items-center gap-10 py-6 sm:flex-row sm:justify-between">
-          <p className="opacity-50">© Data Rangelands, 2025</p>
+          <div className="flex flex-col items-center gap-1 sm:items-start">
+            <p className="opacity-50">© Data Rangelands, 2025</p>
+            <p className="text-center text-xs opacity-50 sm:text-left">{BOUNDARIES_ATTRIBUTION}</p>
+          </div>
           <div className="flex gap-4">
             <p className="opacity-50">{t("Designed and developed by")}:</p>
             <div className="flex gap-4">
