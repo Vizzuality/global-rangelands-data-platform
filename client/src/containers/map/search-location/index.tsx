@@ -20,6 +20,8 @@ import { useDebouncedValue } from "rooks";
 
 import { getLocationBounds, getLocationLabel } from "./utils";
 
+const MIN_SEARCH_LENGTH = 2;
+
 type LocationOption = {
   value: string;
   label: string;
@@ -39,6 +41,7 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
   const { current: map } = useMap();
 
   const [debouncedSearch] = useDebouncedValue(locationSearch, 500);
+  const isSearchable = debouncedSearch.length >= MIN_SEARCH_LENGTH;
 
   const { data: locationData = [] } = useMapboxGeocodingLocations(
     {
@@ -47,13 +50,13 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
       limit: 5,
     },
     {
-      enabled: debouncedSearch.length >= 1,
+      enabled: isSearchable,
       placeholderData: (prev) => prev,
     },
   );
 
   const locationOptions = useMemo(() => {
-    if (debouncedSearch.length < 1) return [];
+    if (!isSearchable) return [];
     return locationData.reduce<LocationOption[]>((prev, feature) => {
       const bbox = feature.properties.bbox;
       if (!bbox) return prev;
@@ -67,7 +70,7 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
         },
       ];
     }, []);
-  }, [locationData, debouncedSearch]);
+  }, [locationData, isSearchable]);
 
   const handleSearchChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
     setLocationSearch(e.target.value);
@@ -110,12 +113,12 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
           </Button>
         </PopoverTrigger>
         <PopoverContent
-          align={!debouncedSearch.length ? "center" : "start"}
+          align={isSearchable ? "start" : "center"}
           sideOffset={20}
           side="left"
           className={cn(
             "relative z-50 w-[348px] overflow-hidden bg-background px-0 py-0 shadow-lg drop-shadow-2xl",
-            !!debouncedSearch.length && "mb-5",
+            isSearchable && "mb-5",
           )}
         >
           <div>
@@ -143,7 +146,7 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
               </PopoverClose>
             </div>
 
-            {!!debouncedSearch.length && (
+            {isSearchable && (
               <SearchResultList title={t("Locations")}>
                 {locationOptions?.length ? (
                   locationOptions.map((option) => (
