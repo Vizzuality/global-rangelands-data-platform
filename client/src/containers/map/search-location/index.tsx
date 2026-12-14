@@ -7,7 +7,7 @@ import {
   SearchResultItemNotFound,
   SearchResultList,
 } from "@/components/ui/search-location";
-import { GeocodingFeature, useMapboxGeocodingLocations } from "@/hooks/mapbox-geocoding";
+import { useMapboxGeocodingLocations } from "@/hooks/mapbox-geocoding";
 import { useTranslations } from "@/i18n";
 import { cn } from "@/lib/utils";
 import { PopoverClose } from "@radix-ui/react-popover";
@@ -18,16 +18,13 @@ import { useMap } from "react-map-gl/mapbox";
 import type { LngLatBoundsLike } from "mapbox-gl";
 import { useDebouncedValue } from "rooks";
 
+import { getLocationBounds, getLocationLabel } from "./utils";
+
 type LocationOption = {
   value: string;
   label: string;
   bbox: LngLatBoundsLike;
 };
-
-function getLocationLabel({ properties }: GeocodingFeature): string {
-  if (properties.full_address) return properties.full_address;
-  return [properties.name, properties.place_formatted].filter(Boolean).join(", ");
-}
 
 type SearchLocationProps = {
   onOpenChange: (open: boolean) => void;
@@ -60,17 +57,13 @@ const SearchLocation = ({ onOpenChange }: SearchLocationProps) => {
     return locationData.reduce<LocationOption[]>((prev, feature) => {
       const bbox = feature.properties.bbox;
       if (!bbox) return prev;
-      const [minLng, minLat, maxLng, maxLat] = bbox;
 
       return [
         ...prev,
         {
           value: feature.id,
           label: getLocationLabel(feature),
-          bbox: [
-            [minLng, minLat],
-            [maxLng, maxLat],
-          ],
+          bbox: getLocationBounds(bbox),
         },
       ];
     }, []);
