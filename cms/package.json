@@ -21,7 +21,7 @@
     "pg": "8.8.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "react-router-dom": "6.30.6",
+    "react-router-dom": "7.18.8",
     "slugify": "1.6.6",
     "strapi-plugin-config-sync": "3.2.0",
     "styled-components": "6.4.3"
@@ -91,7 +91,8 @@
       "import-export-data>archiver": "-",
       "css-select>css-what": "8.1.0",
       "cheerio-select>css-what": "8.1.0",
-      "@strapi/strapi>html-webpack-plugin": "-"
+      "@strapi/strapi>html-webpack-plugin": "-",
+      "react-router-dom": "7.18.8"
     },
     "onlyBuiltDependencies": [
       "@strapi/strapi",
