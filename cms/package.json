@@ -85,7 +85,10 @@
       "@strapi/cloud-cli>minimatch": "11.0.31",
       "cosmiconfig>js-yaml": "4.3.3",
       "@strapi/data-transfer>ws": "8.23.4",
-      "webpack-bundle-analyzer>ws": "8.23.4"
+      "webpack-bundle-analyzer>ws": "8.23.4",
+      "@strapi/admin>rimraf": "6.1.7",
+      "@strapi/core>glob": "15.0.20",
+      "import-export-data>archiver": "-"
     },
     "onlyBuiltDependencies": [
       "@strapi/strapi",

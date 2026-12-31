@@ -150,7 +150,8 @@
       "postcss-nested>postcss-selector-parser": "7.2.1",
       "eslint-plugin-react-hooks>zod": "4.6.7",
       "css-select>domutils": "4.1.2",
-      "orval>js-yaml": "4.3.3"
+      "orval>js-yaml": "4.3.3",
+      "tailwindcss>sucrase": "3.35.1"
     }
   }
 }
