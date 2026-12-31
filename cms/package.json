@@ -90,7 +90,8 @@
       "@strapi/core>glob": "15.0.20",
       "import-export-data>archiver": "-",
       "css-select>css-what": "8.1.0",
-      "cheerio-select>css-what": "8.1.0"
+      "cheerio-select>css-what": "8.1.0",
+      "@strapi/strapi>html-webpack-plugin": "-"
     },
     "onlyBuiltDependencies": [
       "@strapi/strapi",
