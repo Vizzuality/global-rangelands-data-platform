@@ -22,7 +22,7 @@ overrides:
   micromatch@4: 4.0.8
   brace-expansion@1: 1.1.21
   brace-expansion@2: 2.1.7
-  brace-expansion@5: 5.0.12
+  brace-expansion@5: 5.1.6
   ajv@6: 6.15.0
   ajv@8: 8.20.0
   ajv>fast-uri: 3.1.9
@@ -3545,8 +3545,8 @@ packages:
   brace-expansion@2.1.7:
     resolution: {integrity: sha512-uZbew1NqdmPDTMJ8ah1y+b+9QEJrfkXFk3RcTQw3X0jW/xRUvFKsg1CfQdSYGdTbXZWExtU3J3ccxtnfw1Fi0g==}
 
-  brace-expansion@5.0.12:
-    resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -11729,7 +11729,7 @@ snapshots:
     dependencies:
       balanced-match: 1.0.2
 
-  brace-expansion@5.0.12:
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
@@ -14161,7 +14161,7 @@ snapshots:
   minimatch@11.0.31:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.14
-      brace-expansion: 5.0.12
+      brace-expansion: 5.1.6
 
   minimatch@3.1.5:
     dependencies:
