@@ -76,7 +76,10 @@
       "@strapi/core>@modelcontextprotocol/node": "2.1.2",
       "@modelcontextprotocol/node>@hono/node-server": "2.1.8",
       "@strapi/admin>axios": "1.23.0",
-      "@strapi/cloud-cli>axios": "1.23.0"
+      "@strapi/cloud-cli>axios": "1.23.0",
+      "cheerio>parse5": "8.1.1",
+      "parse5-htmlparser2-tree-adapter>parse5": "8.1.1",
+      "parse5-parser-stream>parse5": "8.1.1"
     },
     "onlyBuiltDependencies": [
       "@strapi/strapi",
