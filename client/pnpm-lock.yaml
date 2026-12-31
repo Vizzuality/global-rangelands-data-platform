@@ -3507,44 +3507,44 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vaadin/a11y-base@24.9.14':
-    resolution: {integrity: sha512-ropoBCS9H8sobwZneDbQaqOvOB5ZS8Mn7w9j2WMhSgclUaPIZbGOTV6er58DfaEIx0kWfLgN0Lpqu+1Fc0ssbA==}
+  '@vaadin/a11y-base@24.9.23':
+    resolution: {integrity: sha512-N5sZJM85fJs+8TZO9R9B/dIs/SUm0fAp8ox3HC1hSqqxBUHjssH90Dew7Bz/I993QlDt1sW9naeOteOgoltvRA==}
 
-  '@vaadin/checkbox@24.9.14':
-    resolution: {integrity: sha512-IRR8xNlbTy46G5hddstP1u3qpDy+GOlzQvxcdcL5Off4KtgFBuvBLHHQSQ2frolMP4sjLbeUsaagPWV/lhJ4wQ==}
+  '@vaadin/checkbox@24.9.23':
+    resolution: {integrity: sha512-uCForpxIxMeO8qEfYuPAW0kvcDZqsu+6d4bPnA11evFoBtPKOCwrlbvcIyJeZEUFjAiDa88EtGyIRoqYlA40wA==}
 
-  '@vaadin/component-base@24.9.14':
-    resolution: {integrity: sha512-xTwQJaoSUhWA1xBDls8q6QkNsIlhnQRDCqt/gmLg4ixzjceajPpaobVjIoTeit9a86wwQOK0kkvPTHDM9Yku6Q==}
+  '@vaadin/component-base@24.9.23':
+    resolution: {integrity: sha512-I1Vcp8SOiFrYRV5Qed0kUA2QQg/kMG/HKy4PYEcoZN4yX9gUohXRrDHHs1dNKV3Oq9X7GxiQStMwwq0HsUyqLQ==}
 
-  '@vaadin/field-base@24.9.14':
-    resolution: {integrity: sha512-+B2Q/Q4MzFmBfz/nFdH2RS6YYTt3JvaAgibM1bLJRihiOG2UodKy7FGik3dVcYSdEZR+jBabUNj4YwsQwuKiXw==}
+  '@vaadin/field-base@24.9.23':
+    resolution: {integrity: sha512-E5Q98guth+fLgq2DgUbnmSRXI8EIEMSu/2zeQZGwy2R4VCEDsmwXEM00Y8NcYk2XR6jJNsQo9ivpVg0KkLd1xw==}
 
-  '@vaadin/grid@24.9.14':
-    resolution: {integrity: sha512-kC84mI8wZF8hVWKGIUpLWDR1HvagfySVoB9rt4RBx3sy7C+CGBnw3pHWLMMmED5soMsxuA3AWf27ut7naCudPQ==}
+  '@vaadin/grid@24.9.23':
+    resolution: {integrity: sha512-ZBUfescGU66LT8cuab/Iz8c+TOwjZU3PnfUdw4VLxVBLkUPmsK1beopQbduvGH28gBTx44OBaOWYpfJnc7PgOw==}
 
-  '@vaadin/icon@24.9.14':
-    resolution: {integrity: sha512-o2XrPtXmVX1TFa8Sr/MelnBok9o5Eczs1W6cNMm2kaeD5O8yN5EU+G8Q71po1iBDE4Y+C86zXhcvkGvLlMrIpA==}
+  '@vaadin/icon@24.9.23':
+    resolution: {integrity: sha512-kOcG4ZjZqBrLRQZeKsasOzCRfK7MkwA111Fufuyo2inq10C6Qo+yqHTO+/YRGdaeaNCAGmC7pLKUAdby5XcQzQ==}
 
-  '@vaadin/input-container@24.9.14':
-    resolution: {integrity: sha512-jWtpkbVOKr9MuH5Q2BnwHfzUFii3eZRBET/bxwn2gzRg4pt9KXazBJZ49SCkMYIaAqgAbkJ0vjgbC2+3OVNZYg==}
+  '@vaadin/input-container@24.9.23':
+    resolution: {integrity: sha512-UrFAweHQtiLedIPZ0Jp6UdBVqTpyvTfB2iotzLtbDEagNam5LrN4N7Y0Npzx64J5dJglIqZ9hbArkdFu8GSN3g==}
 
-  '@vaadin/lit-renderer@24.9.14':
-    resolution: {integrity: sha512-knpWn6+/GEJb5x/Ec7JP6JI+FAPPTKDs1XnJZ+PP+2lWo4jrW3OszG9IZK53H2KU4KrDs6iQFQ/qVzzj/71zvA==}
+  '@vaadin/lit-renderer@24.9.23':
+    resolution: {integrity: sha512-23ZCjvIwVicNQNiHE2n0tVb8dw5NEXB0xiaqjVwZAzpOv5pT0i9zwsV9FHQm2npa9H/flOr5j+HgOI5RwbGTQA==}
 
-  '@vaadin/text-field@24.9.14':
-    resolution: {integrity: sha512-ve1is6xG0NopENh122ZgbN/BEffPbWcd37O+2Us4FbgUazcCm2z8AlgGNcroQo+bDDoMfsE7NjY+OfxsS5tPhA==}
+  '@vaadin/text-field@24.9.23':
+    resolution: {integrity: sha512-CgGBTIsSRdIHtRmolsShE/sFLRpAvkb2SlGniLLB5gWbYg6Sz2v/X0THH6g+s+MN2FZoInAqSHhktCbfEbUO2w==}
 
   '@vaadin/vaadin-development-mode-detector@2.0.7':
     resolution: {integrity: sha512-9FhVhr0ynSR3X2ao+vaIEttcNU5XfzCbxtmYOV8uIRnUCtNgbvMOIcyGBvntsX9I5kvIP2dV3cFAOG9SILJzEA==}
 
-  '@vaadin/vaadin-lumo-styles@24.9.14':
-    resolution: {integrity: sha512-jbvnSjvYX0mA4etq382XZ7IObfdQeoDt+v7F4cnJCJUXbGv2lYmESaOofSQnb1RBqST/5KXGk/GWIbRftCu7Qg==}
+  '@vaadin/vaadin-lumo-styles@24.9.23':
+    resolution: {integrity: sha512-HsK/IEtvkx0jhABIX5qFgFxSV37lUYJzKTz5TIrF5KyZ5VP2kLu/66siq/uwU6FZ3yF6IDucnNvxnB6sqmDHhA==}
 
-  '@vaadin/vaadin-material-styles@24.9.14':
-    resolution: {integrity: sha512-2Bl9XtNb6sGE+GpiGxqSRm/RhcU4e9oTEkzHauq8JGmBBvR/15h5CoLGPzzCRKuQpiuwrjhp3Qnz7p8KJiRaAg==}
+  '@vaadin/vaadin-material-styles@24.9.23':
+    resolution: {integrity: sha512-ezKLMp0hWAWHCT9htui2mAtQi7cgRZivCB6ZFiaqXp5Q5rjTtog/XZ4ujj/V1tEfmmGH0cL9hmkJMnk+w3AR/Q==}
 
-  '@vaadin/vaadin-themable-mixin@24.9.14':
-    resolution: {integrity: sha512-t0igrcLaC1MeS//YUHymtGq9pjFfao4vnZTXcNrKDmi5JAozqPDPL916+Nos6/dVWVw1pcctmXdG9Z+joAxc9w==}
+  '@vaadin/vaadin-themable-mixin@24.9.23':
+    resolution: {integrity: sha512-KRDNGtc5wm5Cs5xY3Dcm2PIKoE1uYe50kytdxJ53MkhVytm3fADNObl6sqBg4xzqILirx3ik/Rj3xOmRvFZ91A==}
 
   '@vaadin/vaadin-usage-statistics@2.1.3':
     resolution: {integrity: sha512-8r4TNknD7OJQADe3VygeofFR7UNAXZ2/jjBFP5dgI8+2uMfnuGYgbuHivasKr9WSQ64sPej6m8rDoM1uSllXjQ==}
@@ -6735,9 +6735,6 @@ packages:
   strnum@2.5.1:
     resolution: {integrity: sha512-UM4nTLWzQiDBseVxUGxN0wJzIk0UU89Qi7pKXz9qISo+lhviJikTuikBsK/oFRlpvYHvSdz0TVoLyQ+sEpYwxA==}
 
-  style-observer@0.0.8:
-    resolution: {integrity: sha512-UaIPn33Sx4BJ+goia51Q++VFWoplWK1995VdxQYzwwbFa+FUNLKlG+aiIdG2Vw7VyzIUBi8tqu8mTyg0Ppu6Yg==}
-
   style-to-object@1.0.6:
     resolution: {integrity: sha512-khxq+Qm3xEyZfKd/y9L3oIWQimxuc4STrQKtQn8aSDRHb8mFgpukgX1hdzfrMEW6JCjyJ8p89x+IUMVnCBI1PA==}
 
@@ -7313,7 +7310,7 @@ snapshots:
       '@arcgis/toolkit': 4.34.9
       '@esri/arcgis-html-sanitizer': 4.1.0
       '@esri/calcite-components': 3.3.3
-      '@vaadin/grid': 24.9.14
+      '@vaadin/grid': 24.9.23
       '@zip.js/zip.js': 2.8.26
       luxon: 3.7.2
       marked: 16.3.0
@@ -10800,26 +10797,26 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.11.1':
     optional: true
 
-  '@vaadin/a11y-base@24.9.14':
+  '@vaadin/a11y-base@24.9.23':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@polymer/polymer': 3.5.2
-      '@vaadin/component-base': 24.9.14
+      '@vaadin/component-base': 24.9.23
       lit: 3.3.2
 
-  '@vaadin/checkbox@24.9.14':
+  '@vaadin/checkbox@24.9.23':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@polymer/polymer': 3.5.2
-      '@vaadin/a11y-base': 24.9.14
-      '@vaadin/component-base': 24.9.14
-      '@vaadin/field-base': 24.9.14
-      '@vaadin/vaadin-lumo-styles': 24.9.14
-      '@vaadin/vaadin-material-styles': 24.9.14
-      '@vaadin/vaadin-themable-mixin': 24.9.14
+      '@vaadin/a11y-base': 24.9.23
+      '@vaadin/component-base': 24.9.23
+      '@vaadin/field-base': 24.9.23
+      '@vaadin/vaadin-lumo-styles': 24.9.23
+      '@vaadin/vaadin-material-styles': 24.9.23
+      '@vaadin/vaadin-themable-mixin': 24.9.23
       lit: 3.3.2
 
-  '@vaadin/component-base@24.9.14':
+  '@vaadin/component-base@24.9.23':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@polymer/polymer': 3.5.2
@@ -10827,83 +10824,82 @@ snapshots:
       '@vaadin/vaadin-usage-statistics': 2.1.3
       lit: 3.3.2
 
-  '@vaadin/field-base@24.9.14':
+  '@vaadin/field-base@24.9.23':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@polymer/polymer': 3.5.2
-      '@vaadin/a11y-base': 24.9.14
-      '@vaadin/component-base': 24.9.14
+      '@vaadin/a11y-base': 24.9.23
+      '@vaadin/component-base': 24.9.23
       lit: 3.3.2
 
-  '@vaadin/grid@24.9.14':
+  '@vaadin/grid@24.9.23':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@polymer/polymer': 3.5.2
-      '@vaadin/a11y-base': 24.9.14
-      '@vaadin/checkbox': 24.9.14
-      '@vaadin/component-base': 24.9.14
-      '@vaadin/lit-renderer': 24.9.14
-      '@vaadin/text-field': 24.9.14
-      '@vaadin/vaadin-lumo-styles': 24.9.14
-      '@vaadin/vaadin-material-styles': 24.9.14
-      '@vaadin/vaadin-themable-mixin': 24.9.14
+      '@vaadin/a11y-base': 24.9.23
+      '@vaadin/checkbox': 24.9.23
+      '@vaadin/component-base': 24.9.23
+      '@vaadin/lit-renderer': 24.9.23
+      '@vaadin/text-field': 24.9.23
+      '@vaadin/vaadin-lumo-styles': 24.9.23
+      '@vaadin/vaadin-material-styles': 24.9.23
+      '@vaadin/vaadin-themable-mixin': 24.9.23
       lit: 3.3.2
 
-  '@vaadin/icon@24.9.14':
+  '@vaadin/icon@24.9.23':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@polymer/polymer': 3.5.2
-      '@vaadin/component-base': 24.9.14
-      '@vaadin/vaadin-lumo-styles': 24.9.14
-      '@vaadin/vaadin-themable-mixin': 24.9.14
+      '@vaadin/component-base': 24.9.23
+      '@vaadin/vaadin-lumo-styles': 24.9.23
+      '@vaadin/vaadin-themable-mixin': 24.9.23
       lit: 3.3.2
 
-  '@vaadin/input-container@24.9.14':
+  '@vaadin/input-container@24.9.23':
     dependencies:
       '@polymer/polymer': 3.5.2
-      '@vaadin/component-base': 24.9.14
-      '@vaadin/vaadin-lumo-styles': 24.9.14
-      '@vaadin/vaadin-material-styles': 24.9.14
-      '@vaadin/vaadin-themable-mixin': 24.9.14
+      '@vaadin/component-base': 24.9.23
+      '@vaadin/vaadin-lumo-styles': 24.9.23
+      '@vaadin/vaadin-material-styles': 24.9.23
+      '@vaadin/vaadin-themable-mixin': 24.9.23
       lit: 3.3.2
 
-  '@vaadin/lit-renderer@24.9.14':
+  '@vaadin/lit-renderer@24.9.23':
     dependencies:
       lit: 3.3.2
 
-  '@vaadin/text-field@24.9.14':
+  '@vaadin/text-field@24.9.23':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       '@polymer/polymer': 3.5.2
-      '@vaadin/a11y-base': 24.9.14
-      '@vaadin/component-base': 24.9.14
-      '@vaadin/field-base': 24.9.14
-      '@vaadin/input-container': 24.9.14
-      '@vaadin/vaadin-lumo-styles': 24.9.14
-      '@vaadin/vaadin-material-styles': 24.9.14
-      '@vaadin/vaadin-themable-mixin': 24.9.14
+      '@vaadin/a11y-base': 24.9.23
+      '@vaadin/component-base': 24.9.23
+      '@vaadin/field-base': 24.9.23
+      '@vaadin/input-container': 24.9.23
+      '@vaadin/vaadin-lumo-styles': 24.9.23
+      '@vaadin/vaadin-material-styles': 24.9.23
+      '@vaadin/vaadin-themable-mixin': 24.9.23
       lit: 3.3.2
 
   '@vaadin/vaadin-development-mode-detector@2.0.7': {}
 
-  '@vaadin/vaadin-lumo-styles@24.9.14':
+  '@vaadin/vaadin-lumo-styles@24.9.23':
     dependencies:
       '@polymer/polymer': 3.5.2
-      '@vaadin/component-base': 24.9.14
-      '@vaadin/icon': 24.9.14
-      '@vaadin/vaadin-themable-mixin': 24.9.14
+      '@vaadin/component-base': 24.9.23
+      '@vaadin/icon': 24.9.23
+      '@vaadin/vaadin-themable-mixin': 24.9.23
 
-  '@vaadin/vaadin-material-styles@24.9.14':
+  '@vaadin/vaadin-material-styles@24.9.23':
     dependencies:
       '@polymer/polymer': 3.5.2
-      '@vaadin/component-base': 24.9.14
-      '@vaadin/vaadin-themable-mixin': 24.9.14
+      '@vaadin/component-base': 24.9.23
+      '@vaadin/vaadin-themable-mixin': 24.9.23
 
-  '@vaadin/vaadin-themable-mixin@24.9.14':
+  '@vaadin/vaadin-themable-mixin@24.9.23':
     dependencies:
       '@open-wc/dedupe-mixin': 1.4.0
       lit: 3.3.2
-      style-observer: 0.0.8
 
   '@vaadin/vaadin-usage-statistics@2.1.3':
     dependencies:
@@ -14566,8 +14562,6 @@ snapshots:
   strnum@2.5.1:
     dependencies:
       anynum: 1.0.1
-
-  style-observer@0.0.8: {}
 
   style-to-object@1.0.6:
     dependencies:
