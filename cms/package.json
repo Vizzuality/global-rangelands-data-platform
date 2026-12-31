@@ -83,7 +83,9 @@
       "@strapi/cloud-cli>tar": "8.2.3",
       "@strapi/data-transfer>tar": "8.2.3",
       "@strapi/cloud-cli>minimatch": "11.0.31",
-      "cosmiconfig>js-yaml": "4.3.3"
+      "cosmiconfig>js-yaml": "4.3.3",
+      "@strapi/data-transfer>ws": "8.23.4",
+      "webpack-bundle-analyzer>ws": "8.23.4"
     },
     "onlyBuiltDependencies": [
       "@strapi/strapi",
