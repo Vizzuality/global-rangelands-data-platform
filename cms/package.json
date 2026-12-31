@@ -81,7 +81,8 @@
       "parse5-htmlparser2-tree-adapter>parse5": "8.1.1",
       "parse5-parser-stream>parse5": "8.1.1",
       "@strapi/cloud-cli>tar": "8.2.3",
-      "@strapi/data-transfer>tar": "8.2.3"
+      "@strapi/data-transfer>tar": "8.2.3",
+      "@strapi/cloud-cli>minimatch": "11.0.31"
     },
     "onlyBuiltDependencies": [
       "@strapi/strapi",
