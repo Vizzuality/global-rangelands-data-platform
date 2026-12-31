@@ -61,7 +61,7 @@
       "ajv@8": "8.20.0",
       "ajv>fast-uri": "3.1.9",
       "@strapi/provider-email-sendmail>nodemailer": "10.3.1",
-      "load-yaml-file>js-yaml": "4.3.2",
+      "load-yaml-file>js-yaml": "4.3.3",
       "gaxios>uuid": "11.1.1",
       "teeny-request>uuid": "11.1.1",
       "exceljs>uuid": "11.1.1",
@@ -82,7 +82,8 @@
       "parse5-parser-stream>parse5": "8.1.1",
       "@strapi/cloud-cli>tar": "8.2.3",
       "@strapi/data-transfer>tar": "8.2.3",
-      "@strapi/cloud-cli>minimatch": "11.0.31"
+      "@strapi/cloud-cli>minimatch": "11.0.31",
+      "cosmiconfig>js-yaml": "4.3.3"
     },
     "onlyBuiltDependencies": [
       "@strapi/strapi",

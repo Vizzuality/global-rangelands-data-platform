@@ -27,7 +27,7 @@ overrides:
   ajv@8: 8.20.0
   ajv>fast-uri: 3.1.9
   '@strapi/provider-email-sendmail>nodemailer': 10.3.1
-  load-yaml-file>js-yaml: 4.3.2
+  load-yaml-file>js-yaml: 4.3.3
   gaxios>uuid: 11.1.1
   teeny-request>uuid: 11.1.1
   exceljs>uuid: 11.1.1
@@ -49,6 +49,7 @@ overrides:
   '@strapi/cloud-cli>tar': 8.2.3
   '@strapi/data-transfer>tar': 8.2.3
   '@strapi/cloud-cli>minimatch': 11.0.31
+  cosmiconfig>js-yaml: 4.3.3
 
 importers:
 
@@ -5177,8 +5178,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   jscodeshift@17.3.0:
@@ -12332,7 +12333,7 @@ snapshots:
     dependencies:
       env-paths: 2.2.1
       import-fresh: 3.3.0
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       parse-json: 5.2.0
     optionalDependencies:
       typescript: 5.9.3
@@ -13682,7 +13683,7 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -13995,7 +13996,7 @@ snapshots:
   load-yaml-file@1.0.0:
     dependencies:
       graceful-fs: 4.2.11
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       strip-bom: 5.0.0
 
   loader-utils@2.0.4:

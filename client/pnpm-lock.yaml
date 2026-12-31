@@ -11,7 +11,7 @@ overrides:
   jsonpath-plus: 10.4.0
   lodash: 4.18.1
   express>qs: 6.16.2
-  cosmiconfig>js-yaml: 4.3.2
+  cosmiconfig>js-yaml: 4.3.3
   ajv>fast-uri: 3.1.9
   '@svgr/plugin-svgo>svgo': 3.3.5
   '@svgr/webpack>@babel/core': 7.29.7
@@ -32,6 +32,7 @@ overrides:
   postcss-nested>postcss-selector-parser: 7.2.1
   eslint-plugin-react-hooks>zod: 4.6.7
   css-select>domutils: 4.1.2
+  orval>js-yaml: 4.3.3
 
 importers:
 
@@ -5343,8 +5344,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   jsep@0.3.5:
@@ -11408,7 +11409,7 @@ snapshots:
   cosmiconfig@8.3.6(typescript@5.4.5):
     dependencies:
       import-fresh: 3.3.0
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       parse-json: 5.2.0
       path-type: 4.0.0
     optionalDependencies:
@@ -12909,7 +12910,7 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -13746,7 +13747,7 @@ snapshots:
       execa: 9.6.1
       get-tsconfig: 4.14.3
       jiti: 2.7.0
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       json5: 2.2.3
       string-argv: 0.3.2
     optionalDependencies:
