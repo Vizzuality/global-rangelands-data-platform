@@ -74,7 +74,9 @@
       "postcss-modules-local-by-default>postcss-selector-parser": "7.1.6",
       "postcss-modules-scope>postcss-selector-parser": "7.1.6",
       "@strapi/core>@modelcontextprotocol/node": "2.1.2",
-      "@modelcontextprotocol/node>@hono/node-server": "2.1.8"
+      "@modelcontextprotocol/node>@hono/node-server": "2.1.8",
+      "@strapi/admin>axios": "1.23.0",
+      "@strapi/cloud-cli>axios": "1.23.0"
     },
     "onlyBuiltDependencies": [
       "@strapi/strapi",
